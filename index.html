@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<title> QUIZZLET </title>
+<style>
+body {
+    display: flex;
+    font-size: 15pt;
+    background-color: darkseagreen;
+   justify-content: center;
+   align-items: center;
+}
+.form-box {
+    width: 100%;
+    max-width: 450px;
+    padding: 40px;
+    background: rgb(170, 199, 170);
+    border-radius: 15px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+.container {
+    margin:0 15px;
+}
+
+h2 {
+    font-size: 35px;
+    text-align: center;
+    margin-bottom: 20px;
+    justify-content: center;
+}
+
+input {
+    width: 420px;
+    padding: 6px;
+    background: #eee;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+    font-size:16px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+button {
+    width: 97%;
+    padding: 12px;
+    background: darkgreen;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    color: white;
+    font-weight: 500;
+    margin-bottom: 20px;
+    transition: 0.5s;
+    
+}
+
+button:hover {
+    background-color: darkseagreen;
+    transform: scale(1.05);
+    
+}
+
+select {
+    height= 10px;
+    width: 432px;
+padding: 7px;
+background: #eee;
+border-radius: 6px;
+border: none;
+outline: none;
+font-size:16px;
+color: #333;
+margin-bottom: 20px;
+    
+}
+
+
+  
+</style>
+
+<body>
+    <div class="container">
+        <div class="form-box" id="Login-form"> 
+            <form action="page1.html">
+                <h2>Login</h2>
+                <input type="text" name="lrn" placeholder="Student LRN" minlength="12" maxlength="12" required> <br>
+                <input type="password" name="password" placeholder="password" required> <br>
+                
+             <select name"section" placeholder"section" required>
+    <option value="Beland">Belardo</option>
+    <option value="Banzon">Banzon</option>
+    <option value="Banatao">Banatao</option>
+    <option value="Corpuz">Corpuz</option>
+    <option value="Alzona"> Alzona </option>
+</select>
+                
+                
+                <button type="submit" name="Login">Login</button>
+                
+                
+            </form>
+        </div>
+        
+</body>
